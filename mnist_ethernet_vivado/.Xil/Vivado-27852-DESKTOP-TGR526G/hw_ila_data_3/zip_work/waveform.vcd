@@ -1,0 +1,155 @@
+$date
+        2025-Apr-24 17:04:05
+$end
+$version
+        Vivado v2022.2 (64-bit)
+$end
+$timescale
+        1ps
+$end
+$scope module dut $end
+$var reg 1 " design_1_i/MNIST_TOP_0_m00_axi_WREADY $end
+$var reg 32 # design_1_i/MNIST_TOP_0_m00_axi_AWADDR [31:0] $end
+$var reg 2 C design_1_i/MNIST_TOP_0_m00_axi_BRESP [1:0] $end
+$var reg 1 E design_1_i/MNIST_TOP_0_m00_axi_BVALID $end
+$var reg 1 F design_1_i/MNIST_TOP_0_m00_axi_BREADY $end
+$var reg 32 G design_1_i/MNIST_TOP_0_m00_axi_ARADDR [31:0] $end
+$var reg 1 g design_1_i/MNIST_TOP_0_m00_axi_RREADY $end
+$var reg 1 h design_1_i/MNIST_TOP_0_m00_axi_WVALID $end
+$var reg 1 i design_1_i/MNIST_TOP_0_m00_axi_ARVALID $end
+$var reg 1 j design_1_i/MNIST_TOP_0_m00_axi_ARREADY $end
+$var reg 32 k design_1_i/MNIST_TOP_0_m00_axi_RDATA [31:0] $end
+$var reg 1 -" design_1_i/MNIST_TOP_0_m00_axi_AWVALID $end
+$var reg 1 ." design_1_i/MNIST_TOP_0_m00_axi_AWREADY $end
+$var reg 2 /" design_1_i/MNIST_TOP_0_m00_axi_RRESP [1:0] $end
+$var reg 32 1" design_1_i/MNIST_TOP_0_m00_axi_WDATA [31:0] $end
+$var reg 4 Q" design_1_i/MNIST_TOP_0_m00_axi_WSTRB [3:0] $end
+$var reg 1 U" design_1_i/MNIST_TOP_0_m00_axi_RVALID $end
+$var reg 3 V" design_1_i/MNIST_TOP_0_m00_axi_ARPROT [2:0] $end
+$var reg 3 Y" design_1_i/MNIST_TOP_0_m00_axi_AWPROT [2:0] $end
+$var reg 1 \" design_1_i/MNIST_TOP_0_m00_axi_AWID $end
+$var reg 1 ]" design_1_i/MNIST_TOP_0_m00_axi_BID $end
+$var reg 8 ^" design_1_i/MNIST_TOP_0_m00_axi_AWLEN [7:0] $end
+$var reg 1 f" design_1_i/<const0>_6 $end
+$var reg 3 g" design_1_i/MNIST_TOP_0_m00_axi_AWSIZE [2:0] $end
+$var reg 2 j" design_1_i/MNIST_TOP_0_m00_axi_AWBURST [1:0] $end
+$var reg 1 l" design_1_i/MNIST_TOP_0_m00_axi_ARID $end
+$var reg 1 m" design_1_i/MNIST_TOP_0_m00_axi_AWLOCK $end
+$var reg 8 n" design_1_i/MNIST_TOP_0_m00_axi_ARLEN [7:0] $end
+$var reg 3 v" design_1_i/MNIST_TOP_0_m00_axi_ARSIZE [2:0] $end
+$var reg 2 y" design_1_i/MNIST_TOP_0_m00_axi_ARBURST [1:0] $end
+$var reg 1 {" design_1_i/MNIST_TOP_0_m00_axi_ARLOCK $end
+$var reg 4 |" design_1_i/MNIST_TOP_0_m00_axi_ARCACHE [3:0] $end
+$var reg 4 "# design_1_i/MNIST_TOP_0_m00_axi_AWCACHE [3:0] $end
+$var reg 1 &# design_1_i/<const0>_7 $end
+$var reg 1 '# design_1_i/<const0>_8 $end
+$var reg 1 (# design_1_i/<const0>_9 $end
+$var reg 1 )# design_1_i/<const0>_10 $end
+$var reg 4 *# design_1_i/MNIST_TOP_0_m00_axi_ARQOS [3:0] $end
+$var reg 1 .# design_1_i/<const0>_11 $end
+$var reg 1 /# design_1_i/<const0>_12 $end
+$var reg 1 0# design_1_i/<const0>_13 $end
+$var reg 1 1# design_1_i/<const0>_14 $end
+$var reg 1 2# design_1_i/<const0>_15 $end
+$var reg 4 3# design_1_i/MNIST_TOP_0_m00_axi_AWQOS [3:0] $end
+$var reg 1 7# design_1_i/MNIST_TOP_0_m00_axi_RID $end
+$var reg 1 8# design_1_i/<const0>_16 $end
+$var reg 1 9# design_1_i/MNIST_TOP_0_m00_axi_RLAST $end
+$var reg 1 :# design_1_i/<const0>_17 $end
+$var reg 1 ;# design_1_i/MNIST_TOP_0_m00_axi_WLAST $end
+$var reg 1 <# design_1_i/<const0> $end
+$var reg 1 =# _TRIGGER $end
+$var reg 1 ># _WINDOW $end
+$var reg 1 ?# _GAP $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0"
+b10010000000000000000000000000000 #
+b0 C
+0E
+0F
+b10010000000000010011101101101100 G
+0g
+0h
+0i
+1j
+b11111111111111111111111111101101 k
+0-"
+1."
+b0 /"
+b0 1"
+b1111 Q"
+0U"
+b0 V"
+b0 Y"
+1\"
+0]"
+b11111111 ^"
+0f"
+b10 g"
+b1 j"
+1l"
+0m"
+b11110100 n"
+b10 v"
+b1 y"
+0{"
+b11 |"
+b11 "#
+0&#
+0'#
+0(#
+0)#
+b0 *#
+0.#
+0/#
+00#
+01#
+02#
+b0 3#
+17#
+08#
+19#
+0:#
+0;#
+0<#
+0=#
+1>#
+0?#
+$end
+#507
+b111 1"
+#508
+b10010000111100000000000000000000 #
+b10 ^"
+#512
+1h
+1-"
+1=#
+#513
+1"
+0-"
+0."
+#514
+1."
+b1001000010101110 1"
+#515
+b1 1"
+1;#
+#516
+0"
+0h
+b0 1"
+0;#
+#532
+1E
+1]"
+#533
+1F
+#534
+0E
+0F
+#535
+b111 1"

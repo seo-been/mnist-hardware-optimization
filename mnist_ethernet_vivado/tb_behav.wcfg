@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="124.916 ns"></ZoomStartTime>
+      <ZoomEndTime time="155.017 ns"></ZoomEndTime>
+      <Cursor1Time time="150.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="358"></NameColumnWidth>
+      <ValueColumnWidth column_width="71"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="2" />
+   <wvobject fp_name="group52" type="group">
+      <wvobject fp_name="/tb/m00_axi_aclk" type="logic">
+         <obj_property name="ElementShortName">m00_axi_aclk</obj_property>
+         <obj_property name="ObjectShortName">m00_axi_aclk</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/m00_axi_aresetn" type="logic">
+         <obj_property name="ElementShortName">m00_axi_aresetn</obj_property>
+         <obj_property name="ObjectShortName">m00_axi_aresetn</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_awaddr" type="array">
+         <obj_property name="ElementShortName">s00_axi_awaddr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_awaddr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_awvalid" type="logic">
+         <obj_property name="ElementShortName">s00_axi_awvalid</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_awvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_awready" type="logic">
+         <obj_property name="ElementShortName">s00_axi_awready</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_awready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_wdata" type="array">
+         <obj_property name="ElementShortName">s00_axi_wdata[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_wdata[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_wvalid" type="logic">
+         <obj_property name="ElementShortName">s00_axi_wvalid</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_wvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_wready" type="logic">
+         <obj_property name="ElementShortName">s00_axi_wready</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_wready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_bvalid" type="logic">
+         <obj_property name="ElementShortName">s00_axi_bvalid</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_bvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_bready" type="logic">
+         <obj_property name="ElementShortName">s00_axi_bready</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_bready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_araddr" type="array">
+         <obj_property name="ElementShortName">s00_axi_araddr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_araddr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_arvalid" type="logic">
+         <obj_property name="ElementShortName">s00_axi_arvalid</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_arvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_arready" type="logic">
+         <obj_property name="ElementShortName">s00_axi_arready</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_arready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_rdata" type="array">
+         <obj_property name="ElementShortName">s00_axi_rdata[31:0]</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_rdata[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_rvalid" type="logic">
+         <obj_property name="ElementShortName">s00_axi_rvalid</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_rvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_rready" type="logic">
+         <obj_property name="ElementShortName">s00_axi_rready</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_rready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_bresp" type="logic">
+         <obj_property name="ElementShortName">s00_axi_bresp</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_bresp</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_rresp" type="logic">
+         <obj_property name="ElementShortName">s00_axi_rresp</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_rresp</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_awprot" type="logic">
+         <obj_property name="ElementShortName">s00_axi_awprot</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_awprot</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_wstrb" type="logic">
+         <obj_property name="ElementShortName">s00_axi_wstrb</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_wstrb</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/s00_axi_arprot" type="logic">
+         <obj_property name="ElementShortName">s00_axi_arprot</obj_property>
+         <obj_property name="ObjectShortName">s00_axi_arprot</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject fp_name="group53" type="group">
+      <obj_property name="label">New Group 1</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_ACLK" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ACLK</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ACLK</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_ARESETN" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARESETN</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARESETN</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_AWADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWADDR[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWADDR[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_AWPROT" type="array">
+         <obj_property name="ElementShortName">S_AXI_AWPROT[2:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWPROT[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_AWVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_AWREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_AWREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_AWREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_WDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_WDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_WSTRB" type="array">
+         <obj_property name="ElementShortName">S_AXI_WSTRB[3:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WSTRB[3:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_WVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_WREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_WREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_WREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_BRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_BRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_BVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_BREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_BREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_BREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_ARADDR" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARADDR[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARADDR[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_ARPROT" type="array">
+         <obj_property name="ElementShortName">S_AXI_ARPROT[2:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARPROT[2:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_ARVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_ARREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_ARREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_ARREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_RDATA" type="array">
+         <obj_property name="ElementShortName">S_AXI_RDATA[31:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RDATA[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_RRESP" type="array">
+         <obj_property name="ElementShortName">S_AXI_RRESP[1:0]</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RRESP[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_RVALID" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RVALID</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RVALID</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/S_AXI_RREADY" type="logic">
+         <obj_property name="ElementShortName">S_AXI_RREADY</obj_property>
+         <obj_property name="ObjectShortName">S_AXI_RREADY</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_awaddr" type="array">
+         <obj_property name="ElementShortName">axi_awaddr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">axi_awaddr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_awready" type="logic">
+         <obj_property name="ElementShortName">axi_awready</obj_property>
+         <obj_property name="ObjectShortName">axi_awready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_wready" type="logic">
+         <obj_property name="ElementShortName">axi_wready</obj_property>
+         <obj_property name="ObjectShortName">axi_wready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_bresp" type="array">
+         <obj_property name="ElementShortName">axi_bresp[1:0]</obj_property>
+         <obj_property name="ObjectShortName">axi_bresp[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_bvalid" type="logic">
+         <obj_property name="ElementShortName">axi_bvalid</obj_property>
+         <obj_property name="ObjectShortName">axi_bvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_araddr" type="array">
+         <obj_property name="ElementShortName">axi_araddr[31:0]</obj_property>
+         <obj_property name="ObjectShortName">axi_araddr[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_arready" type="logic">
+         <obj_property name="ElementShortName">axi_arready</obj_property>
+         <obj_property name="ObjectShortName">axi_arready</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_rdata" type="array">
+         <obj_property name="ElementShortName">axi_rdata[31:0]</obj_property>
+         <obj_property name="ObjectShortName">axi_rdata[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_rresp" type="array">
+         <obj_property name="ElementShortName">axi_rresp[1:0]</obj_property>
+         <obj_property name="ObjectShortName">axi_rresp[1:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_rvalid" type="logic">
+         <obj_property name="ElementShortName">axi_rvalid</obj_property>
+         <obj_property name="ObjectShortName">axi_rvalid</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/slv_reg" type="logic">
+         <obj_property name="ElementShortName">slv_reg</obj_property>
+         <obj_property name="ObjectShortName">slv_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/slv_reg_rden" type="logic">
+         <obj_property name="ElementShortName">slv_reg_rden</obj_property>
+         <obj_property name="ObjectShortName">slv_reg_rden</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/slv_reg_wren" type="logic">
+         <obj_property name="ElementShortName">slv_reg_wren</obj_property>
+         <obj_property name="ObjectShortName">slv_reg_wren</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/aw_en" type="logic">
+         <obj_property name="ElementShortName">aw_en</obj_property>
+         <obj_property name="ObjectShortName">aw_en</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/MNIST_done_reg" type="array">
+         <obj_property name="ElementShortName">MNIST_done_reg[31:0]</obj_property>
+         <obj_property name="ObjectShortName">MNIST_done_reg[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/axi_awaddr_d" type="array">
+         <obj_property name="ElementShortName">axi_awaddr_d[31:0]</obj_property>
+         <obj_property name="ObjectShortName">axi_awaddr_d[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/clock_cnt" type="array">
+         <obj_property name="ElementShortName">clock_cnt[31:0]</obj_property>
+         <obj_property name="ObjectShortName">clock_cnt[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/timer_reg" type="logic">
+         <obj_property name="ElementShortName">timer_reg</obj_property>
+         <obj_property name="ObjectShortName">timer_reg</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/C_S_AXI_DATA_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_DATA_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/C_S_AXI_ADDR_WIDTH" type="array">
+         <obj_property name="ElementShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+         <obj_property name="ObjectShortName">C_S_AXI_ADDR_WIDTH[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/ADDR_LSB" type="array">
+         <obj_property name="ElementShortName">ADDR_LSB[31:0]</obj_property>
+         <obj_property name="ObjectShortName">ADDR_LSB[31:0]</obj_property>
+      </wvobject>
+      <wvobject fp_name="/tb/NPU_AXI_SLAVE_S00/OPT_MEM_ADDR_BITS" type="array">
+         <obj_property name="ElementShortName">OPT_MEM_ADDR_BITS[31:0]</obj_property>
+         <obj_property name="ObjectShortName">OPT_MEM_ADDR_BITS[31:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>

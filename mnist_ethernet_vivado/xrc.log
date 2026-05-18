@@ -1,0 +1,14 @@
+Wed Mar  5 17:03:18 2025: Server was asked to start on port: '45225'
+Wed Mar  5 17:03:18 2025: Server is using token UUID: '34233b83-1156-4e1a-9941-eddc31b27352'
+Wed Mar  5 17:03:18 2025: Attempting to start server on port '45225'
+Wed Mar  5 17:03:18 2025: XRC main fifo: created main fifo '/tmp/xrcmain34233b83-1156-4e1a-9941-eddc31b27352', fd read = 10
+Wed Mar  5 17:03:18 2025: Running Rule Check Server
+Wed Mar  5 17:03:18 2025: Version 1.6.1
+Wed Mar  5 17:03:18 2025: Rule Check Server: Accepted socket connection from client
+Wed Mar  5 17:03:18 2025: EXCHANGE_TOKEN received, server token: 34233b83-1156-4e1a-9941-eddc31b27352, passed token: 34233b83-1156-4e1a-9941-eddc31b27352
+Wed Mar  5 17:20:58 2025: STOP_SERVER received, server token: 34233b83-1156-4e1a-9941-eddc31b27352, passed token: 34233b83-1156-4e1a-9941-eddc31b27352
+Wed Mar  5 17:20:58 2025: Socket received request to stop server.
+Wed Mar  5 17:20:58 2025: SERVER: destructor for server bound to port 45225
+Wed Mar  5 17:05:14 2025: XRC main fifo: Good unlink of /tmp/xrcmain56857342-4fab-4ae9-ab6f-a9f38839ac37
+Wed Mar  5 17:05:14 2025: Server exiting with status 0.
+Wed Mar  5 17:05:14 2025: Closing log file.

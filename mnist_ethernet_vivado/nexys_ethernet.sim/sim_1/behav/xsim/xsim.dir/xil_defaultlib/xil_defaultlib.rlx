@@ -1,0 +1,7 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+C:/Users/pc/Desktop/nexys_ethernet_test_timer/nexys_ethernet.sim/sim_1/behav/xsim/glbl.v,1665704903,verilog,,,,glbl,,,,,,,,
+C:/Users/pc/Desktop/nexys_ethernet_test_timer/nexys_ethernet.srcs/sim_1/new/tb.v,1746168877,verilog,,,,tb,,,../../../../nexys_ethernet.gen/sources_1/bd/design_1/ipshared/7698;../../../../nexys_ethernet.gen/sources_1/bd/design_1/ipshared/ec67/hdl,,,,,
+C:/Users/pc/Desktop/nexys_ethernet_test_timer/nexys_ethernet.srcs/sources_1/new/TIMER_AXI_SLAVE_S.v,1746168305,verilog,,C:/Users/pc/Desktop/nexys_ethernet_test_timer/nexys_ethernet.srcs/sim_1/new/tb.v,,NPU_AXI_SLAVE_S00,,,../../../../nexys_ethernet.gen/sources_1/bd/design_1/ipshared/7698;../../../../nexys_ethernet.gen/sources_1/bd/design_1/ipshared/ec67/hdl,,,,,
